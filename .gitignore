@@ -1,33 +1,17 @@
-# Android Studio
-.idea/
+# Gradle cache
 .gradle/
-local.properties
-
+caches/
+daemon/
+kotlin-profile/
+native/
+wrapper/dists/
 # Build
 build/
 app/build/
 
-# Generated
-captures/
-.externalNativeBuild/
-.cxx/
+# Android Studio
+.idea/
+*.iml
 
-# Gradle cache
-caches/
-daemon/
-native/
-wrapper/
-kotlin-profile/
-
-# APK / Bundle
-*.apk
-*.aab
-
-# Logs
-*.log
-
-# Windows
-Thumbs.db
-
-# Mac
-.DS_Store
+# Local config
+local.properties
