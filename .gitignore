@@ -1,0 +1,33 @@
+# Android Studio
+.idea/
+.gradle/
+local.properties
+
+# Build
+build/
+app/build/
+
+# Generated
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Gradle cache
+caches/
+daemon/
+native/
+wrapper/
+kotlin-profile/
+
+# APK / Bundle
+*.apk
+*.aab
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+
+# Mac
+.DS_Store
